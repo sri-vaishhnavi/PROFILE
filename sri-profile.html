@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sri Vaishnavi | Personal Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fb;
+            color: #263248;
+            line-height: 1.7;
+        }
+
+        /* Navigation */
+
+        header {
+            background-color: #14243d;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #8db8e8;
+        }
+
+        /* Home Section */
+
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+            background: linear-gradient(135deg, #14243d, #31577e);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .hero h3 {
+            color: #b9d6f5;
+            font-size: 21px;
+        }
+
+        .hero p {
+            margin: 15px auto;
+            max-width: 650px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #14243d;
+            padding: 12px 28px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #c9ddf3;
+            transform: translateY(-3px);
+        }
+
+        /* Common Sections */
+
+        section {
+            padding: 65px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #234c76;
+            font-size: 29px;
+            margin-bottom: 25px;
+        }
+
+        /* About Section */
+
+        #about p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 16px;
+        }
+
+        /* Skills Section */
+
+        #skills {
+            background-color: #eaf0f7;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .skills div {
+            background-color: white;
+            color: #234c76;
+            padding: 14px 30px;
+            border: 1px solid #d5e0ec;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .skills div:hover {
+            background-color: #234c76;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        /* Projects Section */
+
+        .project {
+            background-color: white;
+            padding: 28px;
+            margin: 22px auto;
+            max-width: 700px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(20, 36, 61, 0.08);
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+        }
+
+        .project h3 {
+            color: #234c76;
+            margin-bottom: 12px;
+        }
+
+        /* Contact Section */
+
+        #contact {
+            background-color: #eaf0f7;
+        }
+
+        #contact p {
+            margin: 14px;
+        }
+
+        #contact a {
+            color: #234c76;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        #contact a:hover {
+            color: #638bb7;
+            text-decoration: underline;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #14243d;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 600px) {
+
+            header {
+                padding: 18px 10px;
+            }
+
+            nav {
+                gap: 15px;
+            }
+
+            nav a {
+                font-size: 13px;
+            }
+
+            .hero {
+                padding: 75px 20px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .hero h3 {
+                font-size: 18px;
+            }
+
+            section {
+                padding: 45px 20px;
+            }
+
+            section h2 {
+                font-size: 25px;
+            }
+
+            .project {
+                padding: 20px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+
+        <section class="hero" id="home">
+
+            <h1>Hello, I'm Sri Vaishnavi</h1>
+
+            <h3>AI & Data Science Student</h3>
+
+            <p>
+                I'm a student at Dr. N.G.P. Institute of Technology.
+                I am passionate about learning new technologies,
+                programming and developing my technical skills.
+            </p>
+
+            <a href="#about" class="btn">Explore More</a>
+
+        </section>
+
+        <!-- About Section -->
+
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                I'm Sri Vaishnavi, a student at Dr. N.G.P.
+                Institute of Technology. I am interested in
+                programming, web development and exploring
+                new technologies. I enjoy learning new skills,
+                improving my knowledge and building projects.
+            </p>
+
+        </section>
+
+        <!-- Skills Section -->
+
+        <section id="skills">
+
+            <h2>My Skills</h2>
+
+            <div class="skills">
+
+                <div>HTML</div>
+                <div>CSS</div>
+                <div>Java</div>
+                <div>Python</div>
+                <div>R Programming</div>
+
+            </div>
+
+        </section>
+
+        <!-- Projects Section -->
+
+        <section id="projects">
+
+            <h2>My Projects</h2>
+
+            <div class="project">
+
+                <h3>Campus Placement Management System</h3>
+
+                <p>
+                    A database management project designed
+                    to manage student details, company information,
+                    placement drives and job applications.
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>Student Dropout Prediction System</h3>
+
+                <p>
+                    A machine learning project focused on
+                    predicting student dropout possibilities
+                    using data analysis and prediction techniques.
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>AI RoadMind Game</h3>
+
+                <p>
+                    An AI-based road navigation game developed
+                    using Python and Pygame. It includes multiple
+                    levels, missions, lives, rewards and
+                    A* pathfinding algorithm.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <p>
+                Email:
+                <a href="mailto:srivaishu0712@gmail.com">
+                    srivaishu0712@gmail.com
+                </a>
+            </p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/vaishnavi0726"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit My GitHub
+                </a>
+            </p>
+
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/sri-vaishnavi-65068031b"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit My LinkedIn
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Sri Vaishnavi. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
